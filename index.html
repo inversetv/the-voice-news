@@ -1487,5 +1487,5 @@ const m=document.getElementById("langMenu");
 document.getElementById("langDrop").onclick=e=>{e.stopPropagation();m.classList.toggle("open")};
 document.addEventListener("click",()=>m.classList.remove("open"));
 m.querySelectorAll("button").forEach(b=>{if(b.dataset.lang===cur)b.classList.add("active");
-b.onclick=()=>{localStorage.setItem("tvn-lang",b.dataset.lang);location.reload()}})})();</script><script>requestAnimationFrame(()=>document.body.classList.add("ready"))</script></body>
+b.onclick=()=>{localStorage.setItem("tvn-lang",b.dataset.lang);location.reload()}})})();</script><script>setTimeout(()=>document.body.classList.add("ready"),350)</script></body>
 </html>
